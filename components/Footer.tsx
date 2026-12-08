@@ -61,8 +61,8 @@ export default function Footer() {
             <p className="text-sm text-gray-400 mb-4 md:mb-0">
               © 2024 Phraum IT Consulting LLP. All rights reserved.
             </p>
-            <a href="mailto:contact@phraum.com" className="text-gray-400 hover:text-blue-400 transition text-sm">
-              contact@phraum.com
+            <a href="mailto:phraumitconsulting@gmail.com" className="text-gray-400 hover:text-blue-400 transition text-sm">
+              phraumitconsulting@gmail.com
             </a>
           </div>
         </div>

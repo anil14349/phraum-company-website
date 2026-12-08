@@ -6,7 +6,7 @@
   "outputDirectory": ".next",
   "env": {
     "NEXT_PUBLIC_COMPANY_NAME": "Phraum IT Consulting LLP",
-    "NEXT_PUBLIC_COMPANY_EMAIL": "privacy@phraum.com",
+    "NEXT_PUBLIC_COMPANY_EMAIL": "phraumitconsulting@gmail.com",
     "NEXT_PUBLIC_COMPANY_LOCATION": "Hyderabad, India"
   },
   "headers": [

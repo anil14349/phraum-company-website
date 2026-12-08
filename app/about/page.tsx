@@ -178,10 +178,14 @@ export default function About() {
             <p className="text-gray-700 mb-6">
               Have questions about Phraum? Want to learn more about our solutions? Get in touch with our team.
             </p>
-            <div className="grid md:grid-cols-2 gap-8">
+            <div className="grid md:grid-cols-3 gap-8">
               <div>
                 <h4 className="font-semibold text-gray-900 mb-2">Email</h4>
-                <p className="text-blue-600"><a href="mailto:contact@phraum.com">contact@phraum.com</a></p>
+                <p className="text-blue-600"><a href="mailto:phraumitconsulting@gmail.com">phraumitconsulting@gmail.com</a></p>
+              </div>
+              <div>
+                <h4 className="font-semibold text-gray-900 mb-2">WhatsApp</h4>
+                <p className="text-blue-600"><a href="https://wa.me/919700060850" target="_blank" rel="noopener noreferrer">+91 97000 60850</a></p>
               </div>
               <div>
                 <h4 className="font-semibold text-gray-900 mb-2">Location</h4>

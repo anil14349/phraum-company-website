@@ -96,7 +96,8 @@ export default function Compliance() {
             </p>
             <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
               <p className="font-semibold text-gray-900 mb-2">Phraum IT Consulting LLP</p>
-              <p className="text-gray-700">Email: privacy@phraum.com</p>
+              <p className="text-gray-700">Email: phraumitconsulting@gmail.com</p>
+              <p className="text-gray-700">WhatsApp: +91 97000 60850 (WhatsApp only, no voice calls)</p>
               <p className="text-gray-700">Address: Hyderabad, India</p>
             </div>
           </section>

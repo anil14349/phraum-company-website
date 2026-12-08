@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { Mail, MessageCircle, MapPin, Clock } from 'lucide-react';
 
 export default function Contact() {
   return (
@@ -51,7 +51,7 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
-                <p className="text-gray-700"><a href="mailto:contact@phraum.com" className="text-blue-600 hover:text-blue-700">contact@phraum.com</a></p>
+                <p className="text-gray-700"><a href="mailto:phraumitconsulting@gmail.com" className="text-blue-600 hover:text-blue-700">phraumitconsulting@gmail.com</a></p>
                 <p className="text-gray-600 text-sm mt-1">We respond within 24 hours</p>
               </div>
             </div>
@@ -59,13 +59,13 @@ export default function Contact() {
             <div className="flex gap-4">
               <div className="flex-shrink-0">
                 <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
-                  <Phone className="text-blue-600" size={24} />
+                  <MessageCircle className="text-blue-600" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Phone</h3>
-                <p className="text-gray-700">+91-XXXXXXXXXX</p>
-                <p className="text-gray-600 text-sm mt-1">Monday - Friday, 9 AM - 6 PM IST</p>
+                <h3 className="font-semibold text-gray-900 mb-1">WhatsApp</h3>
+                <p className="text-gray-700"><a href="https://wa.me/919700060850" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700">+91 97000 60850</a></p>
+                <p className="text-gray-600 text-sm mt-1">WhatsApp only — no voice calls</p>
               </div>
             </div>
 
@@ -161,7 +161,7 @@ export default function Contact() {
           <div className="space-y-6">
             <div className="border border-gray-200 rounded-lg p-6">
               <h3 className="text-lg font-semibold text-gray-900 mb-2">How quickly will you respond to my inquiry?</h3>
-              <p className="text-gray-700">We aim to respond to all inquiries within 24 business hours. For urgent matters, please call us directly.</p>
+              <p className="text-gray-700">We aim to respond to all inquiries within 24 business hours. For urgent matters, please message us on WhatsApp directly.</p>
             </div>
 
             <div className="border border-gray-200 rounded-lg p-6">

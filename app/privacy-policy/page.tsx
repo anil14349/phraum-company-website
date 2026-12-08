@@ -207,8 +207,8 @@ export default function PrivacyPolicy() {
             </p>
             <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
               <p className="font-semibold text-gray-900 mb-2">Phraum IT Consulting LLP</p>
-              <p className="text-gray-700">Email: privacy@phraum.com</p>
-              <p className="text-gray-700">Phone: +91-XXXXXXXXXX</p>
+              <p className="text-gray-700">Email: phraumitconsulting@gmail.com</p>
+              <p className="text-gray-700">WhatsApp: +91 97000 60850 (WhatsApp only, no voice calls)</p>
               <p className="text-gray-700">Address: Hyderabad, India</p>
               <p className="text-gray-700 mt-4">Response time: We will respond to your inquiry within 30 days.</p>
             </div>
