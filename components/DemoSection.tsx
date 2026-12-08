@@ -63,9 +63,22 @@ export default function DemoSection() {
               </div>
             </div>
 
-            <Link href="/contact" className="inline-block px-8 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">
-              Explore All Demos
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://clinic-app-one-henna.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block text-center px-8 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition"
+              >
+                Try Healthcare Demo
+              </a>
+              <Link
+                href="/contact"
+                className="inline-block text-center px-8 py-3 bg-white text-blue-600 border-2 border-blue-600 rounded-lg font-semibold hover:bg-blue-50 transition"
+              >
+                Request Other Demos
+              </Link>
+            </div>
           </div>
 
           {/* Right side - Demo visual mockup */}
