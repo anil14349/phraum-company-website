@@ -190,3 +190,5 @@ For issues or questions, contact Phraum IT Consulting LLP.
 ## License
 
 © 2024 Phraum IT Consulting LLP. All rights reserved.
+
+<!-- Deployed automatically via Vercel GitHub integration -->
