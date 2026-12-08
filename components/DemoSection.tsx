@@ -68,12 +68,37 @@ export default function DemoSection() {
             </Link>
           </div>
 
-          {/* Right side - Screenshot */}
-          <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
-            <div className="aspect-square bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
-              <div className="text-center text-white">
-                <div className="text-7xl mb-4">🎯</div>
-                <p className="text-xl font-semibold">Multi-Product Platform</p>
+          {/* Right side - Demo visual mockup */}
+          <div className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-lg overflow-hidden shadow-lg p-6 sm:p-8">
+            <div className="bg-white rounded-lg p-4 max-w-xs mx-auto shadow-xl">
+              <div className="flex items-center gap-2 mb-4 pb-3 border-b border-gray-100">
+                <div className="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-white text-sm font-bold">S</div>
+                <div>
+                  <p className="text-sm font-semibold text-gray-900">Sunrise Clinic</p>
+                  <p className="text-xs text-green-600">● Online</p>
+                </div>
+              </div>
+              <div className="space-y-2">
+                <div className="bg-gray-100 rounded-lg rounded-tl-none px-3 py-2 text-xs text-gray-700 max-w-[85%]">
+                  Hi! I&apos;d like to book an appointment.
+                </div>
+                <div className="bg-blue-600 rounded-lg rounded-tr-none px-3 py-2 text-xs text-white max-w-[85%] ml-auto">
+                  Sure! We have a slot tomorrow at 10 AM. Shall I confirm? ✅
+                </div>
+              </div>
+            </div>
+            <div className="grid grid-cols-3 gap-3 mt-6">
+              <div className="bg-white/10 rounded-lg p-3 text-center">
+                <p className="text-xl">🏥</p>
+                <p className="text-[10px] text-gray-300 mt-1">Healthcare</p>
+              </div>
+              <div className="bg-white/10 rounded-lg p-3 text-center">
+                <p className="text-xl">📢</p>
+                <p className="text-[10px] text-gray-300 mt-1">AdsAndChats</p>
+              </div>
+              <div className="bg-white/10 rounded-lg p-3 text-center">
+                <p className="text-xl">📚</p>
+                <p className="text-[10px] text-gray-300 mt-1">Coaching</p>
               </div>
             </div>
           </div>
