@@ -1,5 +1,7 @@
 'use client';
 
+import Link from 'next/link';
+
 export default function SolutionsSection() {
   const solutions = [
     {
@@ -51,9 +53,9 @@ export default function SolutionsSection() {
                   </div>
                 ))}
               </div>
-              <button className="text-blue-600 font-semibold hover:text-blue-700 transition">
+              <Link href="/contact" className="text-blue-600 font-semibold hover:text-blue-700 transition">
                 Learn More →
-              </button>
+              </Link>
             </div>
           ))}
         </div>

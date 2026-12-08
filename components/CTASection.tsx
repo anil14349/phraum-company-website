@@ -1,6 +1,7 @@
 'use client';
 
 import { ArrowRight } from 'lucide-react';
+import Link from 'next/link';
 
 export default function CTASection() {
   return (
@@ -14,12 +15,12 @@ export default function CTASection() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <button className="px-8 py-4 bg-white text-blue-600 rounded-lg font-semibold hover:bg-blue-50 transition flex items-center justify-center gap-2">
+          <a href="#solutions" className="px-8 py-4 bg-white text-blue-600 rounded-lg font-semibold hover:bg-blue-50 transition flex items-center justify-center gap-2">
             Explore Solutions <ArrowRight size={20} />
-          </button>
-          <button className="px-8 py-4 bg-blue-700 text-white rounded-lg font-semibold hover:bg-blue-900 transition border-2 border-blue-300">
+          </a>
+          <Link href="/contact" className="px-8 py-4 bg-blue-700 text-white rounded-lg font-semibold hover:bg-blue-900 transition border-2 border-blue-300">
             Get a Demo
-          </button>
+          </Link>
         </div>
 
         <div className="mt-12 pt-12 border-t border-blue-500">
@@ -27,9 +28,9 @@ export default function CTASection() {
           <p className="text-sm text-blue-200">
             Are you a technology partner, reseller, or integration partner? Let's collaborate and create value together.
           </p>
-          <button className="mt-4 px-6 py-2 bg-transparent text-white border-2 border-white rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition">
+          <Link href="/contact" className="inline-block mt-4 px-6 py-2 bg-transparent text-white border-2 border-white rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition">
             Partnership Inquiry
-          </button>
+          </Link>
         </div>
       </div>
     </section>

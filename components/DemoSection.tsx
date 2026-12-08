@@ -1,5 +1,7 @@
 'use client';
 
+import Link from 'next/link';
+
 export default function DemoSection() {
   return (
     <section id="demo" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
@@ -61,9 +63,9 @@ export default function DemoSection() {
               </div>
             </div>
 
-            <button className="px-8 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">
+            <Link href="/contact" className="inline-block px-8 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">
               Explore All Demos
-            </button>
+            </Link>
           </div>
 
           {/* Right side - Screenshot */}

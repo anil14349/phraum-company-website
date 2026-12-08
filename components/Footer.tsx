@@ -1,5 +1,7 @@
 'use client';
 
+import Link from 'next/link';
+
 export default function Footer() {
   return (
     <footer className="bg-gray-900 text-gray-300 py-16 px-4 sm:px-6 lg:px-8">
@@ -28,7 +30,7 @@ export default function Footer() {
               <li><a href="#solutions" className="hover:text-blue-400 transition">Healthcare Software</a></li>
               <li><a href="#solutions" className="hover:text-blue-400 transition">AdsAndChats</a></li>
               <li><a href="#solutions" className="hover:text-blue-400 transition">Coaching App</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition">Custom Development</a></li>
+              <li><Link href="/contact" className="hover:text-blue-400 transition">Custom Development</Link></li>
             </ul>
           </div>
 
@@ -36,10 +38,8 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-white mb-4">Company</h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="/about" className="hover:text-blue-400 transition">About Us</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition">Blog</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition">Careers</a></li>
-              <li><a href="/contact" className="hover:text-blue-400 transition">Contact</a></li>
+              <li><Link href="/about" className="hover:text-blue-400 transition">About Us</Link></li>
+              <li><Link href="/contact" className="hover:text-blue-400 transition">Contact</Link></li>
             </ul>
           </div>
 
@@ -47,10 +47,10 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-white mb-4">Legal</h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="/privacy-policy" className="hover:text-blue-400 transition">Privacy Policy</a></li>
-              <li><a href="/terms-of-service" className="hover:text-blue-400 transition">Terms of Service</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition">Cookie Policy</a></li>
-              <li><a href="#" className="hover:text-blue-400 transition">Compliance</a></li>
+              <li><Link href="/privacy-policy" className="hover:text-blue-400 transition">Privacy Policy</Link></li>
+              <li><Link href="/terms-of-service" className="hover:text-blue-400 transition">Terms of Service</Link></li>
+              <li><Link href="/cookie-policy" className="hover:text-blue-400 transition">Cookie Policy</Link></li>
+              <li><Link href="/compliance" className="hover:text-blue-400 transition">Compliance</Link></li>
             </ul>
           </div>
         </div>
@@ -61,12 +61,9 @@ export default function Footer() {
             <p className="text-sm text-gray-400 mb-4 md:mb-0">
               © 2024 Phraum IT Consulting LLP. All rights reserved.
             </p>
-            <div className="flex gap-6">
-              <a href="#" className="text-gray-400 hover:text-blue-400 transition">Twitter</a>
-              <a href="#" className="text-gray-400 hover:text-blue-400 transition">LinkedIn</a>
-              <a href="#" className="text-gray-400 hover:text-blue-400 transition">GitHub</a>
-              <a href="#" className="text-gray-400 hover:text-blue-400 transition">Instagram</a>
-            </div>
+            <a href="mailto:contact@phraum.com" className="text-gray-400 hover:text-blue-400 transition text-sm">
+              contact@phraum.com
+            </a>
           </div>
         </div>
       </div>
