@@ -33,7 +33,7 @@ export default function Header() {
           {/* CTA Button */}
           <div className="hidden md:flex gap-4">
             <a
-              href="https://clinic-app-one-henna.vercel.app"
+              href="https://phraum-clinic.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-2 text-blue-600 font-medium hover:text-blue-700 transition"
@@ -63,7 +63,7 @@ export default function Header() {
             <Link href="/contact" className="block text-gray-700 hover:text-blue-600">Contact</Link>
             <div className="flex gap-2 pt-2">
               <a
-                href="https://clinic-app-one-henna.vercel.app"
+                href="https://phraum-clinic.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 text-center px-4 py-2 text-blue-600 font-medium border border-blue-600 rounded-lg"

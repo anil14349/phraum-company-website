@@ -65,7 +65,7 @@ export default function DemoSection() {
 
             <div className="flex flex-col sm:flex-row gap-3">
               <a
-                href="https://clinic-app-one-henna.vercel.app"
+                href="https://phraum-clinic.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-center px-8 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition"
